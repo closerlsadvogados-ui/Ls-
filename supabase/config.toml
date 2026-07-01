@@ -1,0 +1,23 @@
+# Configuração local do Supabase CLI.
+# Ajuste project_id ao vincular com `supabase link`.
+project_id = "ls-ia"
+
+[db]
+port = 54322
+major_version = 15
+
+[api]
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+
+[studio]
+port = 54323
+
+[auth]
+enable_signup = false           # usuários internos criados pelo Admin
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/auth/callback"]
+
+[auth.email]
+enable_confirmations = false
